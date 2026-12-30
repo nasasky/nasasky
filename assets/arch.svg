@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="206" viewBox="0 0 880 206" role="img" aria-label="Dual engineering architecture diagram">
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, ui-monospace, monospace; }
+    @keyframes flow { 0% { stroke-dashoffset: 24; } 100% { stroke-dashoffset: 0; } }
+    .wire { stroke-dasharray: 6 6; animation: flow 1.1s linear infinite; }
+  </style>
+
+  <!-- Outer Frame -->
+  <rect x="0.5" y="0.5" width="879" height="205" rx="12" fill="#0d1117" stroke="#30363d"/>
+
+  <!-- Section Title -->
+  <text x="24" y="28" class="mono" font-size="11.5" fill="#8b949e" letter-spacing="1">SYSTEM ARCHITECTURE // TWO CORE TRACKS</text>
+
+  <!-- TRACK A: IoT Cloud-Edge -->
+  <text x="24" y="58" class="mono" font-size="11" font-weight="600" fill="#56d4dd">TRACK A · IOT CLOUD-EDGE PIPELINE</text>
+
+  <!-- Connector wires A -->
+  <line class="wire" x1="176" y1="88" x2="226" y2="88" stroke="#39d3ff" stroke-width="1.6"/>
+  <line class="wire" x1="376" y1="88" x2="426" y2="88" stroke="#58a6ff" stroke-width="1.6"/>
+  <line class="wire" x1="576" y1="88" x2="626" y2="88" stroke="#3fb950" stroke-width="1.6"/>
+
+  <!-- Nodes A -->
+  <g transform="translate(24, 66)">
+    <rect width="152" height="44" rx="8" fill="#161b22" stroke="#f0883e" stroke-opacity="0.7"/>
+    <text x="76" y="19" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#ffa657">EDGE / MCU</text>
+    <text x="76" y="34" text-anchor="middle" class="mono" font-size="10" fill="#8b949e">STM32 · ESP32 · BLE</text>
+  </g>
+  <g transform="translate(226, 66)">
+    <rect width="150" height="44" rx="8" fill="#161b22" stroke="#39d3ff" stroke-opacity="0.7"/>
+    <text x="75" y="19" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#56d4dd">INGEST / BUS</text>
+    <text x="75" y="34" text-anchor="middle" class="mono" font-size="10" fill="#8b949e">MQTT · ACK · GPS</text>
+  </g>
+  <g transform="translate(426, 66)">
+    <rect width="150" height="44" rx="8" fill="#161b22" stroke="#58a6ff" stroke-opacity="0.7"/>
+    <text x="75" y="19" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#79c0ff">CORE BACKEND</text>
+    <text x="75" y="34" text-anchor="middle" class="mono" font-size="10" fill="#8b949e">Go · Gin · PG · Redis</text>
+  </g>
+  <g transform="translate(626, 66)">
+    <rect width="230" height="44" rx="8" fill="#161b22" stroke="#3fb950" stroke-opacity="0.7"/>
+    <text x="115" y="19" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#56d364">MULTI-CLIENT UI</text>
+    <text x="115" y="34" text-anchor="middle" class="mono" font-size="10" fill="#8b949e">Vue 3 Dashboard · Flutter App</text>
+  </g>
+
+  <!-- Divider -->
+  <line x1="24" y1="126" x2="856" y2="126" stroke="#21262d" stroke-width="1"/>
+
+  <!-- TRACK B: Enterprise AI Agent -->
+  <text x="24" y="146" class="mono" font-size="11" font-weight="600" fill="#d2a8ff">TRACK B · ENTERPRISE AI AGENT (ROUTER + SKILL)</text>
+
+  <!-- Connector wires B -->
+  <line class="wire" x1="154" y1="172" x2="192" y2="172" stroke="#bc8cff" stroke-width="1.6"/>
+  <line class="wire" x1="322" y1="172" x2="360" y2="172" stroke="#bc8cff" stroke-width="1.6"/>
+  <line class="wire" x1="510" y1="172" x2="548" y2="172" stroke="#58a6ff" stroke-width="1.6"/>
+  <line class="wire" x1="698" y1="172" x2="736" y2="172" stroke="#3fb950" stroke-width="1.6"/>
+
+  <!-- Nodes B -->
+  <g transform="translate(24, 154)">
+    <rect width="130" height="36" rx="8" fill="#161b22" stroke="#30363d"/>
+    <text x="65" y="22" text-anchor="middle" class="mono" font-size="11" fill="#e6edf3">User Input</text>
+  </g>
+  <g transform="translate(192, 154)">
+    <rect width="130" height="36" rx="8" fill="#161b22" stroke="#bc8cff" stroke-opacity="0.7"/>
+    <text x="65" y="22" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#d2a8ff">Intent Router</text>
+  </g>
+  <g transform="translate(360, 154)">
+    <rect width="150" height="36" rx="8" fill="#161b22" stroke="#bc8cff" stroke-opacity="0.7"/>
+    <text x="75" y="22" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#d2a8ff">Skill (SOP+MCP)</text>
+  </g>
+  <g transform="translate(548, 154)">
+    <rect width="150" height="36" rx="8" fill="#161b22" stroke="#d29922" stroke-opacity="0.75"/>
+    <text x="75" y="22" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#e3b341">HITL Confirm</text>
+  </g>
+  <g transform="translate(736, 154)">
+    <rect width="120" height="36" rx="8" fill="#161b22" stroke="#3fb950" stroke-opacity="0.7"/>
+    <text x="60" y="22" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#56d364">Exec + Audit</text>
+  </g>
+</svg>

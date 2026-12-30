@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="236" viewBox="0 0 880 236" role="img" aria-label="nasasky terminal neofetch">
+  <defs>
+    <linearGradient id="titleBar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1c2128"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, ui-monospace, monospace; }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    .cursor { animation: blink 1s step-end infinite; }
+  </style>
+
+  <!-- Window Frame -->
+  <rect x="0.5" y="0.5" width="879" height="235" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <path d="M 1 12 Q 1 1 12 1 L 868 1 Q 879 1 879 12 L 879 34 L 1 34 Z" fill="url(#titleBar)"/>
+  <line x1="1" y1="34" x2="879" y2="34" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Traffic lights -->
+  <circle cx="22" cy="17.5" r="5.5" fill="#ff5f56"/>
+  <circle cx="40" cy="17.5" r="5.5" fill="#ffbd2e"/>
+  <circle cx="58" cy="17.5" r="5.5" fill="#27c93f"/>
+  <text x="440" y="21.5" text-anchor="middle" class="mono" font-size="11.5" fill="#8b949e">nasasky@dev-node: ~/profile — zsh</text>
+
+  <!-- Left ASCII Emblem -->
+  <g transform="translate(34, 62)" class="mono" font-size="12.5" font-weight="700" fill="#58a6ff">
+    <text x="0" y="14">    _   _____   _____ ___ </text>
+    <text x="0" y="30" fill="#6cb6ff">   / | / /   | / ___//   |</text>
+    <text x="0" y="46" fill="#79c0ff">  /  |/ / /| | \__ \/ /| |</text>
+    <text x="0" y="62" fill="#56d4dd"> / /|  / ___ |___/ / ___ |</text>
+    <text x="0" y="78" fill="#39d3ff">/_/ |_/_/  |_/____/_/  |_|</text>
+    <text x="0" y="102" font-size="11" font-weight="400" fill="#8b949e">  [ cloud-edge // agent ]</text>
+    <!-- Color palette blocks -->
+    <rect x="6" y="118" width="22" height="10" rx="2" fill="#30363d"/>
+    <rect x="32" y="118" width="22" height="10" rx="2" fill="#f85149"/>
+    <rect x="58" y="118" width="22" height="10" rx="2" fill="#3fb950"/>
+    <rect x="84" y="118" width="22" height="10" rx="2" fill="#d29922"/>
+    <rect x="110" y="118" width="22" height="10" rx="2" fill="#58a6ff"/>
+    <rect x="136" y="118" width="22" height="10" rx="2" fill="#bc8cff"/>
+    <rect x="162" y="118" width="22" height="10" rx="2" fill="#39d3ff"/>
+  </g>
+
+  <!-- Vertical separator -->
+  <line x1="258" y1="52" x2="258" y2="214" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Right Spec Sheet -->
+  <g transform="translate(282, 58)" class="mono" font-size="12.5">
+    <text x="0" y="12" fill="#3fb950" font-weight="700">nasasky<tspan fill="#8b949e">@</tspan><tspan fill="#58a6ff">github</tspan></text>
+    <line x1="0" y1="22" x2="560" y2="22" stroke="#21262d" stroke-width="1"/>
+
+    <text x="0" y="42"><tspan fill="#58a6ff" font-weight="600">Role</tspan><tspan fill="#484f58">        :</tspan> <tspan fill="#e6edf3">Full-Stack · IoT/Embedded · AI Agent Engineer</tspan></text>
+    <text x="0" y="64"><tspan fill="#58a6ff" font-weight="600">Backend</tspan><tspan fill="#484f58">     :</tspan> <tspan fill="#e6edf3">Go (Gin / GORM) · Python (FastAPI) · MySQL · PG · Redis</tspan></text>
+    <text x="0" y="86"><tspan fill="#58a6ff" font-weight="600">Clients</tspan><tspan fill="#484f58">     :</tspan> <tspan fill="#e6edf3">Vue 3 (Element Plus) · Flutter / Dart · BLE · FCM</tspan></text>
+    <text x="0" y="108"><tspan fill="#ffa657" font-weight="600">Hardware</tspan><tspan fill="#484f58">    :</tspan> <tspan fill="#e6edf3">STM32F103 · ESP32 · MQTT · 3D Printing · Robotics</tspan></text>
+    <text x="0" y="130"><tspan fill="#d2a8ff" font-weight="600">AI / Agent</tspan><tspan fill="#484f58">  :</tspan> <tspan fill="#e6edf3">LangGraph · LiteLLM · MCP · RAG (pgvector) · Langfuse</tspan></text>
+
+    <text x="0" y="158" fill="#8b949e"><tspan fill="#3fb950">❯</tspan> status --open-source <tspan fill="#79c0ff">"Open to IoT, maker hardware &amp; agent collab"</tspan></text>
+    <rect class="cursor" x="514" y="146" width="7" height="14" rx="1" fill="#3fb950"/>
+  </g>
+</svg>

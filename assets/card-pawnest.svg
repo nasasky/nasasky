@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="426" height="136" viewBox="0 0 426 136" role="img" aria-label="PawNest 3D repository card">
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, ui-monospace, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+  </style>
+  <rect x="0.5" y="0.5" width="425" height="135" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <rect x="1" y="1" width="424" height="3" rx="2" fill="#f0883e"/>
+  <text x="20" y="34" class="mono" font-size="11" fill="#8b949e">nasasky /</text>
+  <text x="20" y="57" class="sans" font-size="19" font-weight="700" fill="#e6edf3">PawNest 3D <tspan class="mono" font-size="12" font-weight="500" fill="#ffa657">(tracate_app)</tspan></text>
+  <rect x="336" y="20" width="70" height="20" rx="10" fill="#161b22" stroke="#f0883e" stroke-opacity="0.6"/>
+  <text x="371" y="34" text-anchor="middle" class="mono" font-size="10" fill="#ffa657">IoT · 3D</text>
+  <text x="20" y="81" class="sans" font-size="12.5" fill="#8b949e">智能猫窝与全栈 IoT 云边协同平台 · 3D 打印模块化硬件</text>
+  <text x="20" y="99" class="mono" font-size="10.5" fill="#6e7681">ESP32 → MQTT → Go → Vue Web / Flutter App</text>
+  <circle cx="26" cy="118" r="4.5" fill="#00ADD8"/>
+  <text x="36" y="122" class="mono" font-size="11" fill="#c9d1d9">Go</text>
+  <circle cx="76" cy="118" r="4.5" fill="#02569B"/>
+  <text x="86" y="122" class="mono" font-size="11" fill="#c9d1d9">Flutter</text>
+  <circle cx="152" cy="118" r="4.5" fill="#e7352c"/>
+  <text x="162" y="122" class="mono" font-size="11" fill="#c9d1d9">ESP32</text>
+  <text x="406" y="122" text-anchor="end" class="mono" font-size="11" fill="#58a6ff">OPEN →</text>
+</svg>
